@@ -75,7 +75,6 @@ Create a `.env.local` file in your project root:
 MONGODB_URI=mongodb://localhost:27017/resume-builder
 
 # For MongoDB Atlas, use:
-# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/resume-builder?retryWrites=true&w=majority
 
 # JWT Configuration
 JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
